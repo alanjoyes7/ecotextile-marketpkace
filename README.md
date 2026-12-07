@@ -2,7 +2,9 @@
 
 A marketplace prototype for textile offcuts and surplus fabric. Sellers can upload material photos, review a proposed classification, and publish a listing. Buyers can browse existing listings.
 
-[Existing Vercel frontend](https://ecotextile-marketpkace.vercel.app/)
+[Browse the sample marketplace](https://alanjoyes-ecotextile.onrender.com/)
+
+The public build opens a credential-free marketplace with fictional lots, category filters and a persistent shortlist. Set `VITE_MARKETPLACE_DEMO=true` to force browser demo mode.
 
 ## Run locally
 

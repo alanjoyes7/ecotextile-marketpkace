@@ -1,0 +1,20 @@
+.textile-demo { max-width: 1150px; margin: auto; padding: clamp(1rem, 5vw, 4rem); color: #1d3428; font-family: system-ui, sans-serif; }
+.textile-demo header { max-width: 45rem; margin-bottom: 2rem; background: none; }
+.textile-demo .market-name { font-weight: 700; }
+.textile-demo h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; margin: .55rem 0 1rem; letter-spacing: -.04em; }
+.textile-demo p { margin: .4rem 0; line-height: 1.5; }
+.market-filters, .market-listings { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.market-filters { margin-bottom: 1.5rem; }
+.market-filters label { font-weight: 650; }
+.textile-demo input, .textile-demo select, .textile-demo button { display: block; width: 100%; padding: .65rem; border: 1px solid #849b8c; border-radius: .45rem; background: #fff; color: #1d3428; font: inherit; }
+.market-listings article, .market-shortlist { background: #fff; border: 1px solid #d4dfd6; border-radius: .75rem; overflow: hidden; }
+.material-color { min-height: 5.5rem; background-color: var(--fabric-color); background-image: repeating-linear-gradient(45deg, transparent 0 3px, #ffffff10 3px 4px); }
+.market-listings .lot, .market-shortlist { padding: 1rem; }
+.market-listings h2, .market-shortlist h2 { font-size: 1.2rem; margin: .25rem 0; }
+.textile-demo button { margin-top: .85rem; background: #e4efe6; cursor: pointer; font-weight: 650; }
+.textile-demo button[aria-pressed="true"] { background: #234f39; color: #fff; }
+.market-shortlist { margin-top: 1.5rem; }
+.market-table { overflow: auto; }
+.market-table table { border-collapse: collapse; width: 100%; min-width: 360px; text-align: left; }
+.market-table th, .market-table td { padding: .55rem; border-bottom: 1px solid #d4dfd6; }
+.textile-demo :focus-visible { outline: 3px solid #805527; outline-offset: 2px; }
