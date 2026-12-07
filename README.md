@@ -18,3 +18,5 @@ Requires Node.js 20+ and a Firebase project. Enable Firebase Authentication, Fir
 The frontend is built with React and Vite. The Express API exposes `GET /health` and routes under `/api/classification` and `/api/waste`. Its rule engine provides classification logic alongside the optional AI service. Firebase handles identity and data storage. In the configured application, sign in to upload fabric, manage your listings, or view the seller dashboard. Material and reuse suggestions are estimates.
 
 See [LICENSE.txt](LICENSE.txt) for the project license.
+
+The hosted demo links to optional accounts. See the [portfolio account setup](https://github.com/alanjoyes7/alanjoyes7#optional-portfolio-accounts) to activate email/password authentication with Firebase Spark. The public demo remains available and does not share or sync its sample data with the account page.

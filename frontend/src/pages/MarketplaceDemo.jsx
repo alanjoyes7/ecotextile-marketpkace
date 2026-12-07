@@ -41,6 +41,7 @@ export default function MarketplaceDemo() {
         <span className="market-name">EcoTextile Marketplace</span>
         <h1>Find a second use for surplus fabric</h1>
         <p>Compare fictional textile lots by weight, reuse category, and estimated cost. Your shortlist stays in this browser.</p>
+        <a href="/account/">Log in or sign up</a>
       </header>
       <div className="market-filters">
         <label>Search materials<input type="search" value={query} onChange={event => setQuery(event.target.value)} /></label>
