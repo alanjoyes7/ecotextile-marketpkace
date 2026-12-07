@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext.jsx";
 import { Recycle, Mail, Lock, Loader2, AlertCircle, Sparkles } from "lucide-react";
 
@@ -10,6 +10,8 @@ const Login = () => {
   const [loading, setLoading] = useState(false);
   const { login, loginWithGoogle } = useAuth();
   const navigate = useNavigate();
+  const returnTo = useLocation().state?.returnTo;
+  const destination = ["/dashboard", "/upload", "/my-listings"].includes(returnTo) ? returnTo : "/";
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -25,7 +27,7 @@ const Login = () => {
       const result = await login(email, password);
       
       if (result.success) {
-        navigate("/");
+        navigate(destination, { replace: true });
       } else {
         setError(result.error || "Failed to sign in");
       }
@@ -43,7 +45,7 @@ const Login = () => {
       const result = await loginWithGoogle();
       
       if (result.success) {
-        navigate("/");
+        navigate(destination, { replace: true });
       } else {
         setError(result.error || "Failed to sign in with Google");
       }

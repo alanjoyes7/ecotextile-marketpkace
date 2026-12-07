@@ -15,6 +15,6 @@ Requires Node.js 20+ and a Firebase project. Enable Firebase Authentication, Fir
 3. In `backend/`, run `npm ci && npm start`.
 4. In `frontend/`, run `npm ci && npm run dev`. Open the Vite URL. Use `npm run build` to verify the production bundle.
 
-The frontend is built with React and Vite. The Express API exposes `GET /health` and routes under `/api/classification` and `/api/waste`. Its rule engine provides classification logic alongside the optional AI service. Firebase handles identity and data storage. Material and reuse suggestions are estimates.
+The frontend is built with React and Vite. The Express API exposes `GET /health` and routes under `/api/classification` and `/api/waste`. Its rule engine provides classification logic alongside the optional AI service. Firebase handles identity and data storage. In the configured application, sign in to upload fabric, manage your listings, or view the seller dashboard. Material and reuse suggestions are estimates.
 
 See [LICENSE.txt](LICENSE.txt) for the project license.
