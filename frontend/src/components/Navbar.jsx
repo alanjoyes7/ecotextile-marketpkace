@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
-import logo from "../assets/logo.png";
+import logo from "../assets/1768095709701.png";
 import { 
   Recycle, 
   Home, 
@@ -69,8 +69,7 @@ const Navbar = () => {
                   to={link.path} 
                   className={`nav-link ${isActive(link.path) ? 'active' : ''}`}
                   style={{
-                    display: 'flex',
-                    alignItems: 'center',
+                      alignItems: 'center',
                     gap: '0.5rem'
                   }}
                 >
